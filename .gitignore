@@ -1,0 +1,72 @@
+# --------------------
+# Python bytecode
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --------------------
+# Virtual environments
+# --------------------
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# --------------------
+# Environment variables / secrets
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# FastAPI / Uvicorn
+# --------------------
+*.log
+logs/
+uvicorn.log
+
+# --------------------
+# Testing / coverage
+# --------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Packaging / build
+# --------------------
+build/
+dist/
+*.egg-info/
+
+# --------------------
+# Database (if local)
+# --------------------
+*.sqlite3
+*.db
+
+# --------------------
+# Cache / temp
+# --------------------
+.cache/
